@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4f0">
+    <meta name="description" content="Get in touch with Meghna about your next project.">
+    <title>Contact — Meghna</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navigation container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="Meghna, home">m<span>.</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu"><span></span><span></span></button>
+        <ul class="nav-links" id="primary-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a class="nav-contact" href="contact.html" aria-current="page">Contact <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="contact section container" aria-labelledby="contact-title">
+        <div class="contact-copy">
+          <p class="eyebrow">04 / YOUR TURN</p>
+          <h1 id="contact-title">Have a good<br>one in mind?</h1>
+          <p class="lead">I'm Meghna, an independent designer and developer. I create thoughtful, easy-to-use websites and digital experiences.</p>
+          <a class="contact-email" href="mailto:abinisha2715@gmail.com">abinisha2715@gmail.com <span aria-hidden="true">↗</span></a>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN <span aria-hidden="true">↗</span></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">INSTAGRAM <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="How should I call you?" required>
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <label for="message">A little about your project</label>
+          <textarea id="message" name="message" rows="4" placeholder="Describe the project goals, key features, preferred style, timeline, and what you would like the website to achieve." required></textarea>
+          <button class="button button-dark form-submit" type="submit">Send a note <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+          <p class="form-note">This demo validates your details locally; connect a form service to receive submissions.</p>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand" href="index.html" aria-label="Back to home">m<span>.</span></a>
+        <p>MADE WITH CARE <span aria-hidden="true">✳</span> © <span class="current-year"></span> MEGHNA</p>
+        <a class="back-to-top" href="index.html">BACK TO HOME ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
